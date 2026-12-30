@@ -8,6 +8,7 @@ Suchmaschinenoptimierung fuer bioco.ch: Strategie und technische Umsetzung.
 
 | Dokument | Beschreibung |
 |----------|--------------|
+| [Stand Dezember 2026](stand-2026-12.md) | Was umgesetzt ist, was offen ist |
 | [Strategie](strategie.md) | Keyword-Analyse, Content-Planung, Grundlagen |
 | [Umsetzung](umsetzung.md) | Technische Checklisten, Meta-Daten, Schema.org |
 

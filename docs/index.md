@@ -37,6 +37,7 @@ Suchmaschinenoptimierung fuer bioco.ch:
 
 | Dokument | Beschreibung |
 |----------|--------------|
+| [Stand Dezember 2026](seo/stand-2026-12.md) | Was umgesetzt ist, was offen ist |
 | [Strategie](seo/strategie.md) | Keyword-Analyse, Content-Planung |
 | [Umsetzung](seo/umsetzung.md) | Technische Checklisten, Meta-Daten |
 

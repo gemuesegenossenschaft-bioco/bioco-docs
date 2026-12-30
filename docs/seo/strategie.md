@@ -1,5 +1,8 @@
 # SEO Plan für biocò.ch
 
+!!! warning "Ursprüngliche Planung von Ende 2025"
+    Diese Seite bleibt als historischer Stand erhalten. Was umgesetzt und was noch offen ist, steht unter [Stand Dezember 2026](stand-2026-12.md).
+
 !!! info "Über dieses Dokument"
     Dies ist die zentrale Strategie für die Suchmaschinenoptimierung (SEO) von biocò.ch. 
     Es dient als Leitfaden für **Redaktion** (Inhalte) und **Entwicklung** (Technik).

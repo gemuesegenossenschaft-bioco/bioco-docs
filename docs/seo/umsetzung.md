@@ -1,5 +1,8 @@
 # SEO Implementation Spec - biocò.ch
 
+!!! warning "Ursprüngliche Planung von Ende 2025"
+    Diese Seite bleibt als historischer Stand erhalten. Was umgesetzt und was noch offen ist, steht unter [Stand Dezember 2026](stand-2026-12.md).
+
 !!! info "Zweck dieses Dokuments"
     Dies ist die **Umsetzungscheckliste** für Entwickler und Content-Manager.
     Sie enthält alle technischen und inhaltlichen Anforderungen für die SEO-Optimierung.
